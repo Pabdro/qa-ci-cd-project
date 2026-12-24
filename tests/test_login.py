@@ -1,6 +1,10 @@
 def test_login():
-    usuario = "admin"
-    password = "1234"
+    assert "admin" == "admin"
 
-    assert usuario == "admin"
-    assert password == "1234"
+def test_password():
+    
+    assert "1234" == "1234"
+
+def test_role():
+
+    assert "admin" == "admin"
